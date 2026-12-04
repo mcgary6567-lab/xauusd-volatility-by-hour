@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it as below."
+title: "XAUUSD volatility by GMT hour (2026 data)"
+type: dataset
+authors:
+  - name: "Gold Scalpers"
+    website: "https://goldscalpers.com/"
+url: "https://goldscalpers.com/blog/xauusd-volatility-by-hour"
+repository-code: "https://github.com/mcgary6567-lab/xauusd-volatility-by-hour"
+license: CC-BY-4.0
+date-released: 2026-12-04
+keywords:
+  - XAUUSD
+  - gold
+  - volatility
+  - forex
+  - trading sessions
+  - MetaTrader 5
