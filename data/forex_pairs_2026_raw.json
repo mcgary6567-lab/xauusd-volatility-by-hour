@@ -1,81 +1,81 @@
 {
  "server": "Exness-MT5Real32",
  "from": "2026-01-05",
- "to": "2026-11-30",
+ "to": "2026-11-20",
  "pairs": {
   "EURUSD": {
    "symbol": "EURUSD",
    "pip": 0.0001,
-   "days": 236,
-   "m5_bars": 67882,
-   "avg_daily_range_pips": 63.6,
-   "avg_spread_pips": 0.71,
+   "days": 199,
+   "m5_bars": 57287,
+   "avg_daily_range_pips": 63.3,
+   "avg_spread_pips": 0.72,
    "median_spread_pips": 0.6,
-   "spread_pct_of_adr": 1.12,
+   "spread_pct_of_adr": 1.14,
    "busiest_hours_gmt": [
     13,
     14,
     15
    ],
    "busiest_hour_avg_m5_range_pips": 5.3,
-   "price_change_pct": -7.3
+   "price_change_pct": -4.1
   },
   "GBPUSD": {
    "symbol": "GBPUSD",
    "pip": 0.0001,
-   "days": 236,
-   "m5_bars": 67827,
-   "avg_daily_range_pips": 80.0,
-   "avg_spread_pips": 0.87,
+   "days": 227,
+   "m5_bars": 65167,
+   "avg_daily_range_pips": 79.8,
+   "avg_spread_pips": 0.88,
    "median_spread_pips": 0.7,
-   "spread_pct_of_adr": 1.09,
+   "spread_pct_of_adr": 1.1,
    "busiest_hours_gmt": [
     13,
     14,
     15
    ],
    "busiest_hour_avg_m5_range_pips": 7.1,
-   "price_change_pct": -3.8
+   "price_change_pct": -2.4
   },
   "USDJPY": {
    "symbol": "USDJPY",
    "pip": 0.01,
-   "days": 236,
-   "m5_bars": 67807,
-   "avg_daily_range_pips": 100.4,
+   "days": 225,
+   "m5_bars": 64690,
+   "avg_daily_range_pips": 101.6,
    "avg_spread_pips": 0.87,
    "median_spread_pips": 0.7,
-   "spread_pct_of_adr": 0.87,
+   "spread_pct_of_adr": 0.86,
    "busiest_hours_gmt": [
     0,
     13,
     14
    ],
    "busiest_hour_avg_m5_range_pips": 7.2,
-   "price_change_pct": 2.6
+   "price_change_pct": 1.8
   },
   "GBPJPY": {
    "symbol": "GBPJPY",
    "pip": 0.01,
-   "days": 236,
-   "m5_bars": 67685,
-   "avg_daily_range_pips": 134.2,
-   "avg_spread_pips": 2.17,
+   "days": 225,
+   "m5_bars": 64558,
+   "avg_daily_range_pips": 133.4,
+   "avg_spread_pips": 2.18,
    "median_spread_pips": 1.6,
-   "spread_pct_of_adr": 1.62,
+   "spread_pct_of_adr": 1.63,
    "busiest_hours_gmt": [
-    8,
+    7,
     13,
     14
    ],
    "busiest_hour_avg_m5_range_pips": 10.4,
-   "price_change_pct": -1.3
+   "price_change_pct": -0.6
   },
   "AUDUSD": {
    "symbol": "AUDUSD",
    "pip": 0.0001,
-   "days": 236,
-   "m5_bars": 67884,
+   "days": 229,
+   "m5_bars": 66062,
    "avg_daily_range_pips": 55.9,
    "avg_spread_pips": 0.7,
    "median_spread_pips": 0.6,
@@ -86,82 +86,65 @@
     15
    ],
    "busiest_hour_avg_m5_range_pips": 4.5,
-   "price_change_pct": -1.3
+   "price_change_pct": -1.4
   },
   "USDCAD": {
    "symbol": "USDCAD",
    "pip": 0.0001,
-   "days": 236,
-   "m5_bars": 67896,
-   "avg_daily_range_pips": 59.2,
+   "days": 208,
+   "m5_bars": 59859,
+   "avg_daily_range_pips": 58.6,
    "avg_spread_pips": 1.12,
    "median_spread_pips": 1.0,
-   "spread_pct_of_adr": 1.9,
+   "spread_pct_of_adr": 1.92,
    "busiest_hours_gmt": [
     13,
     14,
     15
    ],
    "busiest_hour_avg_m5_range_pips": 5.4,
-   "price_change_pct": 3.6
+   "price_change_pct": 1.8
   },
   "EURJPY": {
    "symbol": "EURJPY",
    "pip": 0.01,
-   "days": 236,
-   "m5_bars": 67872,
-   "avg_daily_range_pips": 107.3,
-   "avg_spread_pips": 1.59,
+   "days": 229,
+   "m5_bars": 66052,
+   "avg_daily_range_pips": 107.2,
+   "avg_spread_pips": 1.6,
    "median_spread_pips": 1.1,
-   "spread_pct_of_adr": 1.48,
+   "spread_pct_of_adr": 1.49,
    "busiest_hours_gmt": [
     7,
     13,
     14
    ],
    "busiest_hour_avg_m5_range_pips": 7.6,
-   "price_change_pct": -4.9
-  },
-  "USDCHF": {
-   "symbol": "USDCHF",
-   "pip": 0.0001,
-   "days": 236,
-   "m5_bars": 67866,
-   "avg_daily_range_pips": 54.9,
-   "avg_spread_pips": 1.04,
-   "median_spread_pips": 0.9,
-   "spread_pct_of_adr": 1.89,
-   "busiest_hours_gmt": [
-    13,
-    14,
-    15
-   ],
-   "busiest_hour_avg_m5_range_pips": 4.6,
-   "price_change_pct": 6.9
+   "price_change_pct": -5.2
   },
   "NZDUSD": {
    "symbol": "NZDUSD",
    "pip": 0.0001,
-   "days": 236,
-   "m5_bars": 67895,
-   "avg_daily_range_pips": 49.6,
+   "days": 229,
+   "m5_bars": 66072,
+   "avg_daily_range_pips": 49.8,
    "avg_spread_pips": 1.18,
    "median_spread_pips": 1.0,
-   "spread_pct_of_adr": 2.37,
+   "spread_pct_of_adr": 2.36,
    "busiest_hours_gmt": [
     13,
     14,
     15
    ],
-   "busiest_hour_avg_m5_range_pips": 3.6,
-   "price_change_pct": -6.4
+   "busiest_hour_avg_m5_range_pips": 3.7,
+   "price_change_pct": -5.4
   },
   "XAUUSD": {
    "symbol": "XAUUSD",
    "pip": 0.1,
-   "days": 235,
-   "m5_bars": 64578,
-   "avg_daily_range_pips": 1175.2,
+   "days": 228,
+   "m5_bars": 62894,
+   "avg_daily_range_pips": 1176.8,
    "avg_spread_pips": 1.75,
    "median_spread_pips": 1.68,
    "spread_pct_of_adr": 0.15,
@@ -170,8 +153,8 @@
     13,
     14
    ],
-   "busiest_hour_avg_m5_range_pips": 92.8,
-   "price_change_pct": -19.0
+   "busiest_hour_avg_m5_range_pips": 92.9,
+   "price_change_pct": -20.3
   }
  }
 }
