@@ -66,7 +66,7 @@ Most brokers show MT5 server time as GMT+2 (winter) or GMT+3 (summer). Add two o
 - One broker's price feed and spread. Other brokers' spreads differ, but the shape of the day (which hours are busy) is the same market for everyone.
 - The 21:00 and 22:00 GMT rows have fewer bars (660 and 2,023 against about 2,700 for other hours) because the daily trading break falls in them and moves with US daylight saving time.
 - The Sunday weekday row covers only the few hours after the weekly open.
-- November 2026 is a partial month (1 to 17 November, 18 trading days).
+- November 2026 is a partial month: the data ends on 18 November.
 - The MT5 bar spread is the spread recorded for that bar, not the widest spread inside it, so news spikes are understated.
 - Past volatility does not predict future returns. This is a description of 2026, not trading advice.
 
